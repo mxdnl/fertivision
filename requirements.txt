@@ -1,0 +1,14 @@
+set up a virtual environment with these steps:
+    >> python -m venv venv
+
+    for macOS/Linux
+    >> source venv/bin/activate
+
+    for Windows 
+    >> venv\Scripts\Activate.ps1
+
+modules that are required by the system to function (u can install these using the command: 'pip install <module>' (only install modules after setting up a virtual environment)
+    1. flask
+    2. requests
+
+
