@@ -1,0 +1,95 @@
+/*
+
+* Main App Background: #EFF5F0
+ * Primary Accent Green (Dashboard Title & Card Header Strips): #20603C
+ * Success/Status Green ("Plant Healthy" Text): #2E7D32
+ * Card Containers: #FFFFFF
+ * Log Item Capsules (Rows inside the lists): #F2F7F4
+ * Primary Text (Logs, Timestamps): #333333
+ * Muted Secondary Text ("YOLO automatic detection"): #7C7C7C
+
+*/
+
+:root {
+    --main-app-background: #EFF5F0;
+    --accent-green: #20603C;
+    --font-green: #2E7D32;
+
+}
+
+body {
+    margin: 0;
+    padding: 1rem;
+
+    background-color: var(--main-app-background);
+    font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif
+}
+
+body > h1 {
+    text-align: center;
+    color: var(--font-green);
+    margin-top: 0;
+}
+
+.card-container {
+    display: flex;
+    gap: 1rem;
+
+    height: 250px;
+
+}
+
+.card {
+    flex: 1;
+
+    padding: 0.7rem;
+
+    background-color: #FFFFFF;
+
+    border-top: 4px solid #20603C;
+    border-radius: 10px;
+}
+
+.card > h3 {
+    margin: 0;
+    color: var(--font-green);  
+}
+
+.card > h1 {
+    color: var(--font-green);
+    text-align: center;
+}
+
+.card > p {
+    color: #7C7C7C;
+    text-align: center;
+    font-size: 0.9rem;
+    font-weight: 500;
+    margin: 0.6rem;
+}
+
+.discoloration-logs, .ejection-history {
+    display: flex;
+    flex-direction: column;
+    gap: 0.4rem;
+
+    font-size: 0.85rem;
+    font-weight: 500;
+    color: var(--font-green);
+
+    overflow-y: auto;
+    max-height: calc((2rem * 4) + (0.4rem * 3));;
+
+}
+
+.discoloration-logs::-webkit-scrollbar, .ejection-history::-webkit-scrollbar {
+    display: none;
+}
+
+.discoloration-logs > div, .ejection-history > div {
+    background-color: #F2F7F4;
+    padding: 0.4rem;
+
+    border-left: 3px solid #20603C;
+    border-radius: 10px;
+}
